@@ -1,0 +1,40 @@
+Licencia para la evaluación académica del TFM
+
+Copyright © 2026 Johan Tuarez
+
+Esta licencia abarca el código fuente, los notebooks, la documentación técnica
+y el modelo entrenado incluidos en este repositorio, en la medida en que Johan
+Tuarez sea titular de los derechos correspondientes.
+
+Johan Tuarez concede a la Universidad Internacional de La Rioja (UNIR) una
+licencia gratuita, no exclusiva e intransferible. Las personas que UNIR designe
+para evaluar este TFM pueden acceder a los materiales cubiertos, examinarlos y
+ejecutarlos. También pueden hacer y compartir entre sí las copias internas
+estrictamente necesarias para evaluar el trabajo o revisar su calificación.
+El permiso se aplica desde cualquier país mientras duren esos trámites.
+
+Esta licencia no autoriza la publicación ni la entrega de copias fuera del
+equipo evaluador. Tampoco autoriza el uso comercial ni la reutilización en otros
+proyectos. Johan Tuarez se reserva los demás derechos que le correspondan sobre
+los materiales cubiertos.
+
+La licencia del software no se extiende al conjunto de datos. El conjunto de
+datos comprende todo el contenido de ml/data/, incluidas las facturas XML y
+sus etiquetas en invoices_dataset.zip y las tablas Parquet derivadas.
+
+Johan Tuarez autoriza a UNIR y a sus evaluadores designados a usar esos datos
+exclusivamente para evaluar este TFM, sin solicitar un permiso adicional. Pueden
+hacer y compartir entre sí las copias internas necesarias y procesar los datos
+para reproducir el entrenamiento y los resultados. Este permiso no autoriza
+publicar los datos, entregarlos fuera del equipo evaluador, darles un uso
+comercial ni reutilizarlos en otros proyectos.
+
+Cualquier uso del conjunto de datos fuera de ese permiso requiere autorización
+previa, expresa y por escrito de Johan Tuarez. Las solicitudes deben dirigirse
+directamente a él (@Joletuar en GitHub). Estas condiciones se aplican en la medida
+de los derechos de Johan Tuarez y con las excepciones que establezca la ley.
+
+Los materiales de terceros se rigen por sus propias licencias. Se respetan los
+derechos y las excepciones que la ley reconozca con carácter imperativo.
+Los permisos de visualización y bifurcación dentro de GitHub previstos en los
+términos de la plataforma siguen siendo aplicables.
